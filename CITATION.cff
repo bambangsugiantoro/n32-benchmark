@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Cross-network transfer benchmark for unsupervised intrusion detectors"
+message: "If you use this software, please cite it."
+authors:
+  - family-names: "Sugiantoro"
+    given-names: "Bambang"
+    affiliation: "UIN Sunan Kalijaga, Yogyakarta"
+    email: "bambang.sugiantoro@uin-suka.ac.id"
+# DOI Zenodo: tambahkan setelah rilis

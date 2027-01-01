@@ -1,0 +1,7 @@
+# Versions used for the reported results (Python 3.12.16)
+numpy==2.6.0
+pandas==3.1.2
+pyarrow==27.0.0
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib  # only for make_figures.py; version not recorded on the HPC environment
