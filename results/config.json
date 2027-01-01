@@ -1,0 +1,1 @@
+{"data": ["CIC=data/cic_mid.parquet", "UNSW=data/unsw_mid.parquet", "TON=data_four/ton_mid.parquet", "BOT=data_four/bot_mid.parquet"], "out": "hasil_four", "seeds": 10, "nmax": 100000, "methods": "iforest,pca,knn,ocsvm,lof,ae", "pre": "std_src,std_tgt_unlabeled,quantile_src"}
