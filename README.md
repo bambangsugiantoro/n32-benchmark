@@ -1,6 +1,6 @@
 # Cross-network transfer benchmark for unsupervised intrusion detectors (four NetFlow-v3 datasets)
 
-Code and result tables for the manuscript "Unsupervised Anomaly Detectors under Cross-Network Transfer: A Controlled Benchmark and Evaluation-Protocol Audit on Four NetFlow Datasets" (under preparation).
+Code and result tables for the manuscript "Unsupervised Anomaly Detectors under Cross-Network Transfer: A Controlled Benchmark and Evaluation-Protocol Audit on Four NetFlow Datasets" (submitted for peer review).
 
 ## What it does
 Six unsupervised detectors (Isolation Forest, PCA reconstruction error, kNN distance, one-class SVM, LOF, autoencoder) are fitted on benign traffic of a source network and scored on a target network, in all 12 directions among CIC-IDS-2018, UNSW-NB15, ToN-IoT and BoT-IoT (NetFlow-v3), with three preprocessing variants and 10 seeds (2,160 runs). Thresholds come from source validation data only (p90, p95, p99, mean+3SD). A target-label oracle threshold (maximum Youden index, not F1-optimal) is computed only to audit label-based tuning. CPU only.
@@ -31,4 +31,4 @@ The run is resumable (`<out>/checkpoint.jsonl`); on Slurm use `run_benchmark.sba
 - Environment: see `requirements.txt` (recorded versions; confirm they match the four-dataset run).
 
 ## Citation and licence
-See `CITATION.cff` and `LICENSE` (MIT proposed; the author decides).
+See `CITATION.cff` and `LICENSE` (MIT License).
